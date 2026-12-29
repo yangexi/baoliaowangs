@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yangexi.github.io/baoliaowangs/sitemap.xml
